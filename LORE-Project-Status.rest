@@ -19,8 +19,8 @@ Project Details
 
 Status
 -------
-- Authentication, welcome page, minimal course import (XML only) are done.
-- Working on taxonomy management, authorization, static file support, asynchronous import
+- Search, Authentication, basic authorization, basic taxonomy management, minimal course import (XML only) are done.
+- Working on static file support, asynchronous import, REST APIs, membership management
 
 Blockers
 ------------------
