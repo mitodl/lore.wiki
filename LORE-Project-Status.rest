@@ -19,8 +19,10 @@ Project Details
 
 Status
 -------
-- Search, Authentication, basic authorization, basic taxonomy management, minimal course import (XML only) are done.
-- Working on static file support, asynchronous import, REST APIs, membership management
+- `Version 0.3.0 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 7/2/2015
+- Full text search, authentication, authorization, basic taxonomy management, minimal course import (XML only) are done.
+- Working on faceted search, static file support, content metadata, export
+- Goal is to support the full 8.01r use case by the end of July
 
 Blockers
 ------------------
