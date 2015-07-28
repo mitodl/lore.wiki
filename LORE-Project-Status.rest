@@ -30,8 +30,8 @@ Blockers
 
 Test courses
 ------------
-- github.mit.edu:mitx/content-devops-0001
-- github.mit.edu:mitx/content-mit-801r
-- github.mit.edu:mitx/content-mit-801rTCA
-- github.mit.edu:mitx/content-mit-801cc
-- github.com:edx/edx-demo-course
+- `DevOps course <https://github.mit.edu/mitx/content-devops-0001>`_ github.mit.edu:mitx/content-devops-0001
+- `8.01 Fall 2014 <https://github.mit.edu/mitx/content-mit-801r>`_ github.mit.edu:mitx/content-mit-801r
+- `8.01 TCA Fall 2014 <https://github.mit.edu/mitx/content-mit-801rTCA>`_ github.mit.edu:mitx/content-mit-801rTCA
+- `8.01CC Fall 2014 <https://github.mit.edu/mitx/content-mit-801cc>`_ github.mit.edu:mitx/content-mit-801cc
+- `edX Demo Course <https://github.com/edx/edx-demo-course/>`_ github.com:edx/edx-demo-course
