@@ -37,3 +37,4 @@ Test courses
 - `8.MReVx Summer 2014 <https://github.mit.edu/edX-Archives/edX-Archive-8.MReVx-2T2014>`_ github.mit.edu:edX-Archives/edX-Archive-8.MReVx-2T2014.git
 - `8.MechCx Spring 2015 <https://github.mit.edu/edX-Archives/edX-Archive-8.MechCx-1T2015>`_ github.mit.edu:edX-Archives/edX-Archive-8.MechCx-1T2015.git
 - `edX Demo Course <https://github.com/edx/edx-demo-course/>`_ github.com:edx/edx-demo-course
+- We would like to include 8.01 `Fall 2012 https://github.com/MITx/content-mit-801rq`_ but it needs some clean up first. 
