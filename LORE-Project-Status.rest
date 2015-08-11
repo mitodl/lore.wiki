@@ -37,4 +37,4 @@ Test courses
 - `8.MechCx Spring 2015 <https://github.mit.edu/edX-Archives/edX-Archive-8.MechCx-1T2015>`_ github.mit.edu:edX-Archives/edX-Archive-8.MechCx-1T2015.git
 - `edX Demo Course <https://github.com/edx/edx-demo-course/>`_ github.com:edx/edx-demo-course
 - `8.01 Fall 2012 <https://github.mit.edu/mitx/content-mit-801r-2012_Fall>`_ github.mit.edu:mitx/content-mit-801r-2012_Fall
-- `8.01x <https://github.com/mitx/content-mit-801x>`_
+- `8.01x <https://github.com/mitx/content-mit-801x>`_ github.com:mitx/content-mit-801x
