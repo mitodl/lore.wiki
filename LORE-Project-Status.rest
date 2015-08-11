@@ -14,7 +14,7 @@ Project Details
 - `Demo site (changes frequently) <https://lore-ci.herokuapp.com/>`_
 - `Project in Pivotal Tracker <https://www.pivotaltracker.com/n/projects/1342898>`_
 - `GitHub repository <https://github.com/mitodl/lore/>`_
-- `GitHub issue tracker <https://github.com/mitodl/lore/issues>`_
+- `GitHub issue tracker <https://github.com/mitodl/lore/issues>`_ (`in-progress issues <https://github.com/mitodl/lore/milestones/Next>`_
 - `Open Pull requests <https://github.com/mitodl/lore/pulls>`_
 
 Status
