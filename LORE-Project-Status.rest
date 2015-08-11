@@ -10,7 +10,7 @@ Project Details
 ---------------
 
 - `Full Project description <https://docs.google.com/document/d/13gzDte36eRErjW7zQj8VRX2S218FgPZLxjEQLTSS1aA/edit?usp=sharing>`_
-- `Screen designs <https://projects.invisionapp.com/share/YK2WMS4WN#/screens/76737204?maintainScrollPosition=false>`_
+- `Current Screen designs <http://pureui.com/c/mit/lore/build005/index_alt1.html>`_ (`ui template repo <https://github.com/mitodl/loretemplates>`_)
 - `Demo site (changes frequently) <https://lore-ci.herokuapp.com/>`_
 - `Project in Pivotal Tracker <https://www.pivotaltracker.com/n/projects/1342898>`_
 - `GitHub repository <https://github.com/mitodl/lore/>`_
