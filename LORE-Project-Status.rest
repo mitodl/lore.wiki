@@ -22,7 +22,9 @@ Status
 - `Version 0.7.0 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 8/6/2015
 - All basic features complete: Course import, faceted search, metadata editing, Preview, Export, (sample) Analytics integration
 - Working on bug fixes, improving UI, improving performance
+- 8 out of 135 closed issues have passed acceptance tests
 - Goal is to support the full 8.01r use case by the first week of August
+
 
 Blockers
 ------------------
