@@ -19,11 +19,11 @@ Project Details
 
 Status
 -------
-- `Version 0.9.0 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 8/25/2015
+- `Version 0.10.1 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 9/15/2015
+- Latest update included curation workflow features
 - All basic features complete: Course import, faceted search, metadata editing, Preview, Export, (sample) Analytics integration
 - Working on bug fixes, improving UI, improving performance
-- 36 out of 169 closed issues have passed acceptance tests
-- Goal is to support the full 8.01r use case by the first week of August
+- 26% (60 out of 230) of closed issues have passed acceptance tests
 
 
 Blockers
