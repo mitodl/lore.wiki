@@ -19,9 +19,9 @@ Project Details
 
 Status
 -------
-- `Version 0.11.1 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 9/23/2015
-- Latest update included additional user experience and performance improvements
 - All basic features complete: Course import, faceted search, metadata editing, Preview, Export, (sample) Analytics integration
+- `Version 0.12.1 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 10/27/2015
+- Latest update included additional user experience and performance improvements
 - Working on bug fixes, improving UI, improving performance
 - 26% (60 out of 232) of closed issues have passed acceptance tests
 
