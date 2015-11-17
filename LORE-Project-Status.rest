@@ -23,7 +23,7 @@ Status
 - `Version 0.13.0 <https://github.com/mitodl/lore/blob/master/RELEASE.rst>`_ released on 11/2/2015
 - Latest update included additional user experience and performance improvements
 - Working on bug fixes, improving UI, improving performance
-- 61% (114 out of 286) of closed issues have passed acceptance tests
+- 45% (128 out of 286) of closed issues have passed acceptance tests
 
 
 Blockers
